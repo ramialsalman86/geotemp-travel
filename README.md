@@ -72,28 +72,6 @@ _"Find cities similar to Lisbon"_ returns places that match on climate, coastal 
 
 ---
 
-## The Data
-
-| Metric | Count |
-|--------|-------|
-| Cities | 1,278 |
-| Countries | 166 |
-| Continents | 8 |
-| Coastal cities | 177 |
-| Weather records | 426,413 |
-| Attractions | 32,678 |
-| Activities scored | 29 types × 12 months × 1,278 cities |
-| Climate normals | 15,336 rows |
-| Air quality records | 15,300 rows |
-| Terrain profiles | 1,278 |
-| Tourism seasonality | 15,336 rows |
-| Water bodies | 25,486 |
-| Monthly predictions | 15,336 rows |
-
-Data is updated annually. Weather records span historical daily observations and monthly aggregates.
-
----
-
 ## 24 Tools
 
 ### Discovery & Search
