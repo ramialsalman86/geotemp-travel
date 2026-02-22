@@ -20,8 +20,6 @@ from geotemp_client import GeoTempClient
 openai_client = OpenAI(api_key=os.environ.get("OPENAI_API_KEY", "your_openai_key"))
 geotemp = GeoTempClient(
     api_key=os.environ.get("GEOTEMP_API_KEY", "your_geotemp_key"),
-    mode="hosted",
-    base_url="https://mcp-travel-data.onrender.com/api",
 )
 
 # Define GeoTemp tools for OpenAI

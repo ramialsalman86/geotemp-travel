@@ -21,11 +21,7 @@ import math
 
 class MultiCityOptimizer:
     def __init__(self, api_key: str = "your_api_key"):
-        self.client = GeoTempClient(
-            api_key=api_key,
-            mode="hosted",
-            base_url="https://mcp-travel-data.onrender.com/api",
-        )
+        self.client = GeoTempClient(api_key=api_key)
 
     def plan_multi_city_route(
         self,

@@ -161,11 +161,7 @@ Single dependency: `requests`. Python 3.10+.
 ```python
 from geotemp_client import GeoTempClient
 
-client = GeoTempClient(
-    api_key="your_api_key",
-    mode="hosted",
-    base_url="https://mcp-travel-data.onrender.com/api"
-)
+client = GeoTempClient(api_key="your_api_key")
 
 # Plan a trip
 trip = client.plan_trip(
@@ -201,8 +197,7 @@ import json
 import httpx
 from geotemp_client import GeoTempClient
 
-client = GeoTempClient(api_key="your_key", mode="hosted",
-                       base_url="https://mcp-travel-data.onrender.com/api")
+client = GeoTempClient(api_key="your_key")
 
 # Tool schemas (tell the LLM what it can call)
 tools = [
@@ -337,8 +332,7 @@ GeoTemp works with any AI agent framework. The pattern is always the same: expos
 ```python
 from openai import OpenAI
 client = OpenAI()
-geotemp = GeoTempClient(api_key="your_key", mode="hosted",
-                        base_url="https://mcp-travel-data.onrender.com/api")
+geotemp = GeoTempClient(api_key="your_key")
 
 response = client.chat.completions.create(
     model="gpt-4o-mini",
@@ -425,8 +419,7 @@ LLM_MODEL = "llama3.1"
 All API access requires a Bearer token:
 
 ```python
-client = GeoTempClient(api_key="gt_live_xxxxx", mode="hosted",
-                       base_url="https://mcp-travel-data.onrender.com/api")
+client = GeoTempClient(api_key="gt_live_xxxxx")
 ```
 
 Or via HTTP header for direct REST/SSE calls:
@@ -458,6 +451,12 @@ Authorization: Bearer gt_live_xxxxx
 - **PyPI:** [pypi.org/project/geotemp-travel](https://pypi.org/project/geotemp-travel/)
 - **MCP Server:** `https://mcp-travel-data.onrender.com`
 - **Quick Start:** [QUICKSTART.md](QUICKSTART.md)
+
+---
+
+## Contact
+
+**Rami Al-Salman** — [ramialsalman9@gmail.com](mailto:ramialsalman9@gmail.com)
 
 ---
 

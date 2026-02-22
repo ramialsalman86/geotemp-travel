@@ -81,8 +81,6 @@ from geotemp_client import GeoTempClient
 
 client = GeoTempClient(
     api_key="gt_live_replace_me",
-    mode="hosted",
-    base_url="https://mcp-travel-data.onrender.com/api"
 )
 
 result = client.plan_trip(
@@ -109,8 +107,6 @@ from geotemp_client import GeoTempClient
 # ── GeoTemp client ──
 client = GeoTempClient(
     api_key="gt_live_replace_me",
-    mode="hosted",
-    base_url="https://mcp-travel-data.onrender.com/api"
 )
 
 # ── LLM config (Cloudflare Workers AI — our production LLM) ──

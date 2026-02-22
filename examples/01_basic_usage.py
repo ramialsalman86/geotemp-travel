@@ -13,8 +13,6 @@ from geotemp_client import GeoTempClient
 # Initialize client — set GEOTEMP_API_KEY env var or pass api_key directly
 client = GeoTempClient(
     api_key=os.environ.get("GEOTEMP_API_KEY", "your_api_key"),
-    mode="hosted",
-    base_url="https://mcp-travel-data.onrender.com/api",
 )
 
 print("=" * 60)
